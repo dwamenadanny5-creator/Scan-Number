@@ -24,10 +24,8 @@ a.btn{display:block;text-align:center;background:#111;color:#fff;text-decoration
 <div class="tabs"><button id="t1" class="on" onclick="show(1)">Share mine</button>
 <button id="t2" onclick="show(2)">Scan theirs</button></div>
 
-<div id="page1"><div class="card">
-<h2>My Profile</h2>
-<img id="photoPreview">
-<label>Profile photo</label><input id="photo" type="file" accept="image/*" onchange="loadPhoto(event)">
+<div id="page1"><div class="card"><h2>My Profile</h2><img id="photoPreview">
+<label>Profile photo</label><input type="file" accept="image/*" onchange="loadPhoto(event)">
 <label>Full name *</label><input id="name" placeholder="Danny Dwamena">
 <label>Phone *</label><input id="phone" type="tel" placeholder="233594221108">
 <label>Email</label><input id="email" type="email">
@@ -35,129 +33,42 @@ a.btn{display:block;text-align:center;background:#111;color:#fff;text-decoration
 <label>House address</label><input id="address" placeholder="House / street / area">
 <label>Home town</label><input id="hometown" placeholder="Home town">
 <label>Basic school</label><input id="basic" placeholder="Basic school attended">
-
-<label>SHS</label>
-<input id="shs" list="shsList" placeholder="Type and select your SHS" autocomplete="off">
+<label>SHS</label><input id="shs" list="shsList" placeholder="Type and select your SHS" autocomplete="off">
 <datalist id="shsList">
-<option value="Achimota School, Accra"><option value="Accra Academy">
-<option value="Accra Girls' Senior High School"><option value="Adisadel College, Cape Coast">
-<option value="Aggrey Memorial Senior High School"><option value="Akosombo International School">
-<option value="Anglican Senior High School, Kumasi"><option value="Asanteman Senior High School">
-<option value="Bishop Herman College, Kpando"><option value="Bolgatanga Senior High School">
-<option value="Chemu Senior High School, Tema"><option value="Dormaa Senior High School">
-<option value="Ghana National College, Cape Coast"><option value="Ghana Senior High School, Tamale">
-<option value="Holy Child School, Cape Coast"><option value="Islamic Senior High School, Kumasi">
-<option value="Keta Senior High Technical School"><option value="Koforidua Senior High Technical School">
-<option value="Krobo Girls' Senior High School"><option value="Kumasi Academy">
-<option value="Kumasi Girls' Senior High School"><option value="Kumasi High School">
-<option value="Labone Senior High School"><option value="Mfantsipim School, Cape Coast">
-<option value="Mfantsiman Girls' Senior High School"><option value="Mawuli School, Ho">
-<option value="Nkwatia Presbyterian Senior High School"><option value="Notre Dame Girls' Senior High School, Sunyani">
-<option value="Ofori Panin Senior High School"><option value="Okuapeman School, Akropong">
-<option value="Opoku Ware School, Kumasi"><option value="Pope John Senior High School, Koforidua">
-<option value="Prempeh College, Kumasi"><option value="Presbyterian Boys' Senior High School (PRESEC), Legon">
-<option value="Presbyterian Senior High School, Osu"><option value="St. Augustine's College, Cape Coast">
-<option value="St. James Seminary Senior High School, Sunyani"><option value="St. John's School, Sekondi">
-<option value="St. Louis Senior High School, Kumasi"><option value="St. Mary's Senior High School, Accra">
-<option value="St. Peter's Senior High School, Nkwatia"><option value="St. Rose's Senior High School, Akwatia">
-<option value="Sunyani Senior High School"><option value="Swedru Senior High School">
-<option value="T.I. Ahmadiyya Senior High School, Kumasi"><option value="Takoradi Senior High School">
-<option value="Tamale Senior High School"><option value="Techiman Senior High School">
-<option value="Tema Senior High School"><option value="Tepa Senior High School">
-<option value="University Practice Senior High School, Cape Coast">
-<option value="Wesley Girls' High School, Cape Coast"><option value="West Africa Senior High School, Accra">
-<option value="Yaa Asantewaa Girls' Senior High School, Kumasi">
-<option value="Adventist Senior High School, Kumasi"><option value="Abuakwa State College">
-<option value="Bechem Presbyterian Senior High School"><option value="Ghanata Senior High School, Dodowa">
-<option value="Kadjebi-Asato Senior High School"><option value="Konongo Odumase Senior High School">
-<option value="Nkawkaw Senior High School"><option value="Osei Kyeretwie Senior High School, Kumasi">
-<option value="Osei Tutu Senior High School, Akropong-Ashanti"><option value="Simms Senior High School, Fawoade">
-<option value="Tarkwa Senior High School"><option value="Twene Amanfo Senior High Technical School, Sunyani">
-<option value="Wa Senior High School"><option value="Winneba Senior High School">
+<option value="Achimota School, Accra"><option value="Accra Academy"><option value="Accra Girls' Senior High School"><option value="Adisadel College, Cape Coast"><option value="Aggrey Memorial Senior High School"><option value="Bishop Herman College, Kpando"><option value="Bolgatanga Senior High School"><option value="Chemu Senior High School, Tema"><option value="Ghana National College, Cape Coast"><option value="Holy Child School, Cape Coast"><option value="Keta Senior High Technical School"><option value="Koforidua Senior High Technical School"><option value="Krobo Girls' Senior High School"><option value="Kumasi Academy"><option value="Kumasi Girls' Senior High School"><option value="Kumasi High School"><option value="Labone Senior High School"><option value="Mfantsipim School, Cape Coast"><option value="Mfantsiman Girls' Senior High School"><option value="Mawuli School, Ho"><option value="Ofori Panin Senior High School"><option value="Okuapeman School, Akropong"><option value="Opoku Ware School, Kumasi"><option value="Pope John Senior High School, Koforidua"><option value="Prempeh College, Kumasi"><option value="Presbyterian Boys' Senior High School (PRESEC), Legon"><option value="St. Augustine's College, Cape Coast"><option value="St. Louis Senior High School, Kumasi"><option value="St. Mary's Senior High School, Accra"><option value="St. Peter's Senior High School, Nkwatia"><option value="St. Rose's Senior High School, Akwatia"><option value="Sunyani Senior High School"><option value="Swedru Senior High School"><option value="T.I. Ahmadiyya Senior High School, Kumasi"><option value="Takoradi Senior High School"><option value="Tamale Senior High School"><option value="Tema Senior High School"><option value="Wesley Girls' High School, Cape Coast"><option value="West Africa Senior High School, Accra"><option value="Yaa Asantewaa Girls' Senior High School, Kumasi"><option value="Nkawkaw Senior High School"><option value="Osei Kyeretwie Senior High School, Kumasi"><option value="Tarkwa Senior High School"><option value="Wa Senior High School"><option value="Winneba Senior High School">
 </datalist>
-
-<label>University</label>
-<input id="uni" list="uniList" placeholder="Type and select your university" autocomplete="off">
+<label>University</label><input id="uni" list="uniList" placeholder="Type and select your university" autocomplete="off">
 <datalist id="uniList">
-<option value="University of Ghana, Legon (UG)"><option value="Kwame Nkrumah University of Science and Technology, Kumasi (KNUST)">
-<option value="University of Cape Coast (UCC)"><option value="University of Education, Winneba (UEW)">
-<option value="University for Development Studies, Tamale (UDS)"><option value="University of Mines and Technology, Tarkwa (UMaT)">
-<option value="University of Health and Allied Sciences, Ho (UHAS)"><option value="University of Energy and Natural Resources, Sunyani (UENR)">
-<option value="University of Professional Studies, Accra (UPSA)"><option value="Ghana Institute of Management and Public Administration (GIMPA)">
-<option value="Accra Technical University"><option value="Kumasi Technical University">
-<option value="Cape Coast Technical University"><option value="Ho Technical University">
-<option value="Koforidua Technical University"><option value="Sunyani Technical University">
-<option value="Takoradi Technical University"><option value="Tamale Technical University">
-<option value="Akenten Appiah-Menka University of Skills Training and Entrepreneurial Development (AAMUSTED)">
-<option value="University of Environment and Sustainable Development, Somanya (UESD)">
-<option value="Ashesi University"><option value="Central University, Accra">
-<option value="Valley View University"><option value="Pentecost University">
-<option value="Presbyterian University, Ghana"><option value="Methodist University Ghana">
-<option value="Catholic University of Ghana, Sunyani"><option value="Islamic University College, Ghana">
-<option value="Wisconsin International University College"><option value="All Nations University, Koforidua">
-<option value="Regional Maritime University"><option value="Ghana Communication Technology University (GCTU)">
-<option value="Garden City University College, Kumasi"><option value="Christ Apostolic University College, Kumasi">
-<option value="Dominion University College"><option value="Knutsford University College">
-<option value="Lancaster University Ghana"><option value="Academic City University College">
-<option value="Mountcrest University College"><option value="KAAF University College">
-<option value="BlueCrest University College"><option value="Ghana School of Law">
-<option value="Ensign Global College"><option value="Data Link Institute, Tema">
-<option value="Zenith University College"><option value="African University College of Communications (AUCC)">
-<option value="None / Not yet">
+<option value="University of Ghana, Legon (UG)"><option value="Kwame Nkrumah University of Science and Technology, Kumasi (KNUST)"><option value="University of Cape Coast (UCC)"><option value="University of Education, Winneba (UEW)"><option value="University for Development Studies, Tamale (UDS)"><option value="University of Mines and Technology, Tarkwa (UMaT)"><option value="University of Health and Allied Sciences, Ho (UHAS)"><option value="University of Energy and Natural Resources, Sunyani (UENR)"><option value="University of Professional Studies, Accra (UPSA)"><option value="GIMPA"><option value="Accra Technical University"><option value="Kumasi Technical University"><option value="Cape Coast Technical University"><option value="Ho Technical University"><option value="Koforidua Technical University"><option value="Sunyani Technical University"><option value="Takoradi Technical University"><option value="Tamale Technical University"><option value="Ashesi University"><option value="Central University, Accra"><option value="Valley View University"><option value="Pentecost University"><option value="Presbyterian University, Ghana"><option value="Methodist University Ghana"><option value="Catholic University of Ghana, Sunyani"><option value="Wisconsin International University College"><option value="All Nations University, Koforidua"><option value="Regional Maritime University"><option value="Ghana Communication Technology University (GCTU)"><option value="Garden City University College, Kumasi"><option value="Lancaster University Ghana"><option value="Academic City University College"><option value="BlueCrest University College"><option value="Ghana School of Law"><option value="None / Not yet">
 </datalist>
-
-<label>Marriage status</label>
-<select id="marital"><option value="">Select</option><option>Single</option><option>Married</option><option>Divorced</option><option>Widowed</option></select>
+<label>Marriage status</label><select id="marital"><option value="">Select</option><option>Single</option><option>Married</option><option>Divorced</option><option>Widowed</option></select>
 <label>Job title</label><input id="title" placeholder="Cyber Security">
 <label>Company</label><input id="company" placeholder="Dornny Markey">
 <label>Note (optional)</label><textarea id="note"></textarea>
-<button class="big" onclick="makeQR()">▦ Make my QR</button>
-</div>
+<button class="big" onclick="makeQR()">Save profile & Make my QR</button>
+<p id="saved" style="text-align:center;font-weight:bold;color:green"></p></div>
 <div class="card green"><div id="qr">Your QR appears here</div>
-<p>Scanner will get all the profile information above.</p>
-<a id="download" class="btn hide" download="my-contact.vcf">Save contact file</a></div></div>
+<p>Scanner will get all the profile information above.</p></div></div>
 
-<div id="page2" class="hide"><div class="card">
-<h2>Scan their QR</h2><div id="reader"></div>
+<div id="page2" class="hide"><div class="card"><h2>Scan their QR</h2><div id="reader"></div>
 <button class="big" onclick="startScan()">Start camera</button>
 <button class="big" style="background:#333" onclick="stopScan()">Stop camera</button>
 <div id="result" style="margin-top:16px"></div>
-<a id="saveScanned" class="btn hide" download="contact.vcf">Save this contact</a>
-</div></div></div>
+<a id="saveScanned" class="btn hide">Add to phone contacts</a></div></div></div>
 
 <script>
 let scanner=null;const $=id=>document.getElementById(id);const v=id=>$(id).value.trim();
-function show(n){$('page1').classList.toggle('hide',n!=1);$('page2').classList.toggle('hide',n!=2);
-$('t1').classList.toggle('on',n==1);$('t2').classList.toggle('on',n==2);if(n==1)stopScan();}
-function loadPhoto(e){const f=e.target.files[0];if(!f)return;const r=new FileReader();
-r.onload=()=>{$('photoPreview').src=r.result;$('photoPreview').style.display='block';localStorage.profilePhoto=r.result;};
-r.readAsDataURL(f);}
+const F=['name','phone','email','dob','address','hometown','basic','shs','uni','marital','title','company','note'];
+function show(n){$('page1').classList.toggle('hide',n!=1);$('page2').classList.toggle('hide',n!=2);$('t1').classList.toggle('on',n==1);$('t2').classList.toggle('on',n==2);if(n==1)stopScan();}
+function loadPhoto(e){const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{$('photoPreview').src=r.result;$('photoPreview').style.display='block';localStorage.profilePhoto=r.result;};r.readAsDataURL(f);}
 if(localStorage.profilePhoto){$('photoPreview').src=localStorage.profilePhoto;$('photoPreview').style.display='block';}
-function extra(){return [
- v('hometown')?'Home town: '+v('hometown'):'',
- v('basic')?'Basic school: '+v('basic'):'',
- v('shs')?'SHS: '+v('shs'):'',
- v('uni')?'University: '+v('uni'):'',
- v('marital')?'Marriage status: '+v('marital'):'',
- v('note')?'Note: '+v('note'):''].filter(Boolean).join('\\n');}
-function vcard(){return ["BEGIN:VCARD","VERSION:3.0","FN:"+v('name'),"TEL;TYPE=CELL:"+v('phone'),
- v('email')?"EMAIL:"+v('email'):"",v('dob')?"BDAY:"+v('dob'):"",
- v('address')?"ADR;TYPE=HOME:;;"+v('address')+";;;;":"",
- v('title')?"TITLE:"+v('title'):"",v('company')?"ORG:"+v('company'):"",
- extra()?"NOTE:"+extra():"","END:VCARD"].filter(Boolean).join("\n");}
-function makeQR(){if(!v('name')||!v('phone')){alert("Enter name and phone");return;}
- localStorage.profile=JSON.stringify(Object.fromEntries(['name','phone','email','dob','address','hometown','basic','shs','uni','marital','title','company','note'].map(k=>[k,v(k)])));
- const t=vcard();$('qr').innerHTML="";
- new QRCode($('qr'),{text:t,width:250,height:250,correctLevel:QRCode.CorrectLevel.L});
- const a=$('download');a.href=URL.createObjectURL(new Blob([t],{type:"text/vcard"}));a.classList.remove('hide');}
+function save(){localStorage.profile=JSON.stringify(Object.fromEntries(F.map(k=>[k,v(k)])));$('saved').textContent='Saved ✓';}
+document.querySelectorAll('input,select,textarea').forEach(e=>e.addEventListener('input',save));
+function extra(){return [v('hometown')?'Home town: '+v('hometown'):'',v('basic')?'Basic school: '+v('basic'):'',v('shs')?'SHS: '+v('shs'):'',v('uni')?'University: '+v('uni'):'',v('marital')?'Marriage status: '+v('marital'):'',v('note')?'Note: '+v('note'):''].filter(Boolean).join('\\n');}
+function vcard(){return ["BEGIN:VCARD","VERSION:3.0","FN:"+v('name'),"TEL;TYPE=CELL:"+v('phone'),v('email')?"EMAIL:"+v('email'):"",v('dob')?"BDAY:"+v('dob'):"",v('address')?"ADR;TYPE=HOME:;;"+v('address')+";;;;":"",v('title')?"TITLE:"+v('title'):"",v('company')?"ORG:"+v('company'):"",extra()?"NOTE:"+extra():"","END:VCARD"].filter(Boolean).join("\n");}
+function makeQR(){if(!v('name')||!v('phone')){alert("Enter name and phone");return;}save();$('qr').innerHTML="";new QRCode($('qr'),{text:vcard(),width:250,height:250,correctLevel:QRCode.CorrectLevel.L});$('saved').textContent='Saved ✓ Profile saved. Let them scan the QR.';}
 try{const p=JSON.parse(localStorage.profile||'{}');Object.keys(p).forEach(k=>{if($(k))$(k).value=p[k];});}catch(e){}
-function parse(t){const get=k=>{const m=t.match(new RegExp('^'+k+'[^:]*:(.*)$','m'));return m?m[1].replace(/\\n/g,'\n').replace(/;/g,' '):'';};
- const rows=[['Name',get('FN')],['Phone',get('TEL')],['Email',get('EMAIL')],['Date of birth',get('BDAY')],
- ['House address',get('ADR')],['Job title',get('TITLE')],['Company',get('ORG')],['Profile',get('NOTE')]];
- $('result').innerHTML=rows.filter(r=>r[1]).map(r=>'<div class="row"><b>'+r[0]+'</b>'+r[1].replace(/\n/g,'<br>')+'</div>').join('')||t;}
-function startScan(){if(scanner)return;scanner=new Html5Qrcode("reader");
- scanner.start({facingMode:"environment"},{fps:10,qrbox:250},d=>{parse(d);
- const a=$('saveScanned');a.href=URL.createObjectURL(new Blob([d],{type:"text/vcard"}));a.classList.remove('hide');stopScan();},()=>{})
- .catch(e=>alert("Camera failed: "+e));}
+function parse(t){const get=k=>{const m=t.match(new RegExp('^'+k+'[^:]*:(.*)$','m'));return m?m[1].replace(/\\n/g,'\n').replace(/;/g,' '):'';};const rows=[['Name',get('FN')],['Phone',get('TEL')],['Email',get('EMAIL')],['Date of birth',get('BDAY')],['House address',get('ADR')],['Job title',get('TITLE')],['Company',get('ORG')],['Profile',get('NOTE')]];$('result').innerHTML=rows.filter(r=>r[1]).map(r=>'<div class="row"><b>'+r[0]+'</b>'+r[1].replace(/\n/g,'<br>')+'</div>').join('')||t;}
+function startScan(){if(scanner)return;scanner=new Html5Qrcode("reader");scanner.start({facingMode:"environment"},{fps:10,qrbox:250},d=>{parse(d);const a=$('saveScanned');a.download='contact-'+Date.now()+'.vcf';a.href=URL.createObjectURL(new Blob([d],{type:"text/vcard"}));a.classList.remove('hide');stopScan();},()=>{}).catch(e=>alert("Camera failed: "+e));}
 function stopScan(){if(scanner){scanner.stop().catch(()=>{});scanner=null;}}
 </script></body></html>
