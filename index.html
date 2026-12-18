@@ -23,6 +23,7 @@ a.btn{display:block;text-align:center;background:#111;color:#fff;text-decoration
 .row{padding:10px 0;border-bottom:1px solid #eee;text-align:left}.row b{display:block;color:#666;font-size:13px}
 .person{display:flex;align-items:center;gap:14px;padding:14px;border:1px solid #eee;border-radius:18px;margin-top:12px;cursor:pointer;background:#fff}
 .avatar{width:56px;height:56px;border-radius:50%;background:#064e3b;color:#fff;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:bold;flex:none}
+#scanStatus{font-weight:bold;text-align:center;padding:12px;border-radius:14px;background:#eee}
 </style></head><body><div class="wrap">
 <h1>SCAN CONTACT</h1>
 <div class="tabs"><button id="t1" class="on" onclick="show(1)">My profile</button>
@@ -67,6 +68,7 @@ a.btn{display:block;text-align:center;background:#111;color:#fff;text-decoration
 <div id="savedList"></div>
 <a id="saveScanned" class="btn hide">Add to phone contacts</a>
 <h2 style="margin-top:28px">Scan their QR</h2>
+<p id="scanStatus">Camera is off</p>
 <div id="reader"></div>
 <button class="big" onclick="startScan()">Start camera</button>
 <button class="big" style="background:#333" onclick="stopScan()">Stop camera</button>
@@ -105,6 +107,12 @@ const a=$('saveScanned');a.download='contact-'+Date.now()+'.vcf';
 a.href=URL.createObjectURL(new Blob([t],{type:"text/vcard"}));a.classList.remove('hide');
 renderSaved();window.scrollTo(0,0);}
 renderSaved();
-function startScan(){if(scanner)return;scanner=new Html5Qrcode("reader");scanner.start({facingMode:"environment"},{fps:10,qrbox:250},d=>{receive(d);stopScan();},()=>{}).catch(e=>alert("Camera failed: "+e));}
-function stopScan(){if(scanner){scanner.stop().catch(()=>{});scanner=null;}}
+function setStatus(t,c){const s=$('scanStatus');s.textContent=t;s.style.background=c;s.style.color='#fff';}
+function startScan(){if(scanner)return;setStatus('Starting camera...','#666');scanner=new Html5Qrcode("reader");
+scanner.start({facingMode:"environment"},{fps:15,qrbox:250},d=>{
+if(d.includes('BEGIN:VCARD')){setStatus('Found ✓ Profile received','#064e3b');if(navigator.vibrate)navigator.vibrate(200);receive(d);stopScan(true);}
+else{setStatus('Wrong QR ✗ This is not a Scan Contact profile. Keep scanning...','#b63a17');}
+},()=>{}).then(()=>setStatus('Scanning... Point the box at their QR code','#b63a17'))
+.catch(e=>{setStatus('Camera failed: '+e,'#b63a17');scanner=null;});}
+function stopScan(found){if(scanner){scanner.stop().catch(()=>{});scanner=null;}if(!found&&$('scanStatus'))setStatus('Camera is off','#666');}
 </script></body></html>
